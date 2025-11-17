@@ -1,0 +1,48 @@
+/* GENERAL */
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER BACKGROUND */
+.header-bg {
+    background-image: url('https://i.postimg.cc/kg5GktYG/Gemini-Generated-Image-luxury-copia.png');
+    background-size: cover;
+    background-position: center;
+    height: 50vh;
+}
+
+/* NAVBAR SPACE FIX */
+main {
+    padding-top: 100px;
+}
+
+/* PRODUCT CARDS */
+.card {
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    transition: transform .2s;
+}
+.card:hover {
+    transform: translateY(-5px);
+}
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+.card-title {
+    min-height: 45px;
+    overflow: hidden;
+}
+.card-text {
+    height: 20px;
+    overflow: hidden;
+}
+
+/* CART BADGE ANIMATION */
+#cartCount {
+    animation: pulse 1.2s infinite;
+}
+@keyframes pulse {
+    0% { transform: scale(1);}
+    50% { transform: scale(1.2);}
+    100% { transform: scale(1);}
+}
